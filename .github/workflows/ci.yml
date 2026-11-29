@@ -1,0 +1,31 @@
+name: Checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y fonts-wqy-zenhei
+      - run: python -m pip install .
+      - run: python -m unittest discover -s tests -v
+      - name: Export the installed offline example from another directory
+        run: |
+          cd "$RUNNER_TEMP"
+          k12-worksheet sample --output-dir worksheet-export
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          path = Path('worksheet-export')
+          docs = list(path.glob('docx/*.docx'))
+          pdfs = list(path.glob('pdf/*.pdf'))
+          assert len(docs) == len(pdfs) == 2
+          for file in docs:
+              with ZipFile(file) as archive:
+                  assert b'<m:f>' in archive.read('word/document.xml')
+          assert all(p.read_bytes().startswith(b'%PDF-') for p in pdfs)
+          PY

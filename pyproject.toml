@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "k12-worksheet-generator"
+version = "0.1.0"
+description = "Validate and export middle-school math worksheets to Word and PDF"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "Pillow>=10",
+  "python-docx>=1.1",
+  "reportlab>=4",
+]
+
+[project.scripts]
+k12-worksheet = "k12_exercises_generator.cli:main"
+
+[tool.setuptools.package-data]
+k12_exercises_generator = ["examples/*.json", "prompts/*.md"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,0 +1,590 @@
+{
+  "title": "反比例函数入门",
+  "subtitle": "离线示例 · 认识反比例关系",
+  "objectives": [
+    {
+      "id": "recognize",
+      "text": "识别标准形式 y=k/x，指出 k，并知道 k≠0、x≠0。"
+    },
+    {
+      "id": "value",
+      "text": "给定非零 x，代入表达式求 y。"
+    },
+    {
+      "id": "expression",
+      "text": "已知图像经过一点，用 k=xy 求表达式。"
+    }
+  ],
+  "prerequisites": [
+    "有理数乘除",
+    "简单代入",
+    "分清点坐标中的横坐标与纵坐标"
+  ],
+  "scope_exclusions": [
+    "图像的象限和增减性",
+    "面积规律",
+    "与一次函数的交点",
+    "复杂应用题与压轴题"
+  ],
+  "knowledge_blocks": [
+    {
+      "id": "concept",
+      "title": "1. 什么是反比例函数",
+      "content": [
+        "定义：两个变量的乘积等于同一个非零常数时，它们之间的关系可写成 \\(y=\\frac{k}{x}\\)（\\(k\\ne0\\)），叫作反比例函数。",
+        "条件：这里的 \\(k\\) 是固定的数，\\(x\\) 可以改变，但不能取0。因为除以0没有意义，所以 \\(x=0\\) 不属于自变量的取值范围。",
+        "读式：在 \\(y=\\frac{6}{x}\\) 中，固定数 \\(k=6\\)；在 \\(y=\\frac{-3}{x}\\) 中，\\(k=-3\\)，负号也是固定数的一部分。",
+        "辨析：\\(y=3x\\) 是把 \\(x\\) 乘3，\\(y=\\frac{3}{x}\\) 是用3除以 \\(x\\)，两者不是同一种关系。",
+        "验证乘积：下表中 \\(x\\) 与对应的 \\(y\\) 相乘都等于6；这可以帮助理解固定的是乘积，而不是 \\(x\\) 或 \\(y\\) 本身。"
+      ],
+      "table": [
+        [
+          "x",
+          "1",
+          "2",
+          "3",
+          "6"
+        ],
+        [
+          "y",
+          "6",
+          "3",
+          "2",
+          "1"
+        ]
+      ],
+      "objective_id": "recognize",
+      "method_id": "recognize-standard"
+    },
+    {
+      "id": "substitute",
+      "title": "2. 代入求值",
+      "content": [
+        "任务：已知函数表达式和 \\(x\\) 的值，求对应的 \\(y\\)。只把给定数代入 \\(x\\) 的位置，\\(k\\) 保持不变。",
+        "步骤依据：\\(y=\\frac{k}{x}\\) 表示 \\(k\\div x\\)，因此先代入分母，再计算除法。分母是负数时，代入时给它加括号。",
+        "符号检查：同号相除得正数，异号相除得负数；不要把除法误写成乘法。",
+        "验算方法：算完以后将所得 \\(y\\) 与给定的 \\(x\\) 相乘，检查是否回到 \\(k\\)。例如 \\(6\\div(-2)=-3\\)，并且 \\((-2)\\times(-3)=6\\)。"
+      ],
+      "objective_id": "value",
+      "method_id": "substitute"
+    },
+    {
+      "id": "point",
+      "title": "3. 由一个点确定表达式",
+      "content": [
+        "坐标含义：图像经过点 \\(P(a,b)\\)，表示当 \\(x=a\\) 时，\\(y=b\\)。横坐标在前，纵坐标在后，两者是一组对应值。",
+        "方法依据：由 \\(y=\\frac{k}{x}\\)，等式两边乘 \\(x\\)，得到 \\(xy=k\\)。因此把点的两个坐标相乘，就能确定 \\(k\\)。",
+        "答题规范：先写设式 \\(y=\\frac{k}{x}\\)，再算 \\(k=ab\\)，最后把这个数代回表达式。只写 \\(k\\) 的值，还没有回答函数表达式。",
+        "自我检查：将原来的横坐标代回求出的表达式，应当得到原来的纵坐标。如果不一致，先检查负号和乘法。"
+      ],
+      "objective_id": "expression",
+      "method_id": "point-product"
+    }
+  ],
+  "method_cards": [
+    {
+      "id": "recognize-standard",
+      "title": "识别三步",
+      "steps": [
+        "对照 y=k/x",
+        "找到固定数 k",
+        "检查 k≠0、x≠0"
+      ]
+    },
+    {
+      "id": "substitute",
+      "title": "代入四步",
+      "steps": [
+        "找到 x",
+        "代入分母",
+        "完成计算",
+        "写出 y"
+      ]
+    },
+    {
+      "id": "point-product",
+      "title": "由点求式四步",
+      "steps": [
+        "读出横、纵坐标",
+        "计算 k=xy",
+        "写成 y=k/x",
+        "代回给定点检查"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "number": "例1",
+      "role": "worked-example",
+      "objective_id": "recognize",
+      "method_id": "recognize-standard",
+      "prompt": "指出 y=6/x 中的 k，并判断 x 能否取 0。",
+      "answer": "k=6；x 不能取 0。",
+      "solution_steps": [
+        "表达式已经是 y=k/x 的形式，分子位置的固定数是 6。",
+        "除数不能为 0，所以 x≠0。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 4,
+      "hints": [],
+      "misconception": "认为 k 可以随着 x 改变，或认为 x 可以取 0。",
+      "template_id": "recognize-standard",
+      "parameters": {
+        "k": 6
+      },
+      "workspace_lines": 2,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 3,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "A2",
+      "number": "练1",
+      "role": "guided-practice",
+      "objective_id": "recognize",
+      "method_id": "recognize-standard",
+      "prompt": "指出 y=8/x 中的 k。",
+      "answer": "k=8。",
+      "solution_steps": [
+        "与 y=k/x 对照，分子位置的固定数是 8，所以 k=8。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 2,
+      "hints": [
+        "看分子位置的固定数。"
+      ],
+      "misconception": "把 x 当成 k。",
+      "template_id": "recognize-standard",
+      "parameters": {
+        "k": 8
+      },
+      "workspace_lines": 2,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 3,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "A3",
+      "number": "练4",
+      "role": "independent-practice",
+      "objective_id": "recognize",
+      "method_id": "recognize-standard",
+      "prompt": "在 y=-3/x 与 y=3x 中找出反比例函数，并指出 k。",
+      "answer": "y=-3/x 是反比例函数，k=-3。",
+      "solution_steps": [
+        "y=-3/x 符合 y=k/x 且 k=-3≠0；y=3x 不符合这一形式。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 2,
+      "hints": [],
+      "misconception": "只看到含 x 就判断为反比例函数。",
+      "template_id": "recognize-choice",
+      "parameters": {
+        "k": -3
+      },
+      "workspace_lines": 2,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 3,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "B1",
+      "number": "例2",
+      "role": "worked-example",
+      "objective_id": "value",
+      "method_id": "substitute",
+      "prompt": "已知 y=12/x，当 x=3 时，求 y。",
+      "answer": "y=4",
+      "solution_steps": [
+        "把 x=3 代入 y=12/x。",
+        "y=12/3=4。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 3,
+      "hints": [],
+      "misconception": "把 x 乘到 k 上，或漏掉负号。",
+      "template_id": "substitute-value",
+      "parameters": {
+        "k": 12,
+        "x": 3
+      },
+      "workspace_lines": 2,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 12,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "B2",
+      "number": "练2",
+      "role": "guided-practice",
+      "objective_id": "value",
+      "method_id": "substitute",
+      "prompt": "已知 y=8/x，当 x=2 时，求 y。请写出代入与计算的过程。",
+      "answer": "y=4",
+      "solution_steps": [
+        "把 x=2 代入 y=8/x。",
+        "y=8/2=4。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 2,
+      "hints": [
+        "先把给定的 x 写到分母的位置。"
+      ],
+      "misconception": "把 x 乘到 k 上，或漏掉负号。",
+      "template_id": "substitute-value",
+      "parameters": {
+        "k": 8,
+        "x": 2
+      },
+      "workspace_lines": 2,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 12,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "B3",
+      "number": "练5",
+      "role": "independent-practice",
+      "objective_id": "value",
+      "method_id": "substitute",
+      "prompt": "已知 y=6/x，当 x=3 时，求 y。",
+      "answer": "y=2",
+      "solution_steps": [
+        "把 x=3 代入 y=6/x。",
+        "y=6/3=2。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 3,
+      "hints": [],
+      "misconception": "把 x 乘到 k 上，或漏掉负号。",
+      "template_id": "substitute-value",
+      "parameters": {
+        "k": 6,
+        "x": 3
+      },
+      "workspace_lines": 2,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 12,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "B4",
+      "number": "练6",
+      "role": "independent-practice",
+      "objective_id": "value",
+      "method_id": "substitute",
+      "prompt": "已知 y=6/x，当 x=-2 时，求 y。",
+      "answer": "y=-3",
+      "solution_steps": [
+        "把 x=-2 代入 y=6/x。",
+        "y=6/-2=-3。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 3,
+      "hints": [],
+      "misconception": "把 x 乘到 k 上，或漏掉负号。",
+      "template_id": "substitute-value",
+      "parameters": {
+        "k": 6,
+        "x": -2
+      },
+      "workspace_lines": 2,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 12,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "C1",
+      "number": "例3",
+      "role": "worked-example",
+      "objective_id": "expression",
+      "method_id": "point-product",
+      "prompt": "反比例函数图像经过点 P(2,3)，求这个反比例函数的表达式。",
+      "answer": "y=6/x",
+      "solution_steps": [
+        "点 (2,3) 在图像上，所以 x=2，y=3。",
+        "k=xy=2×3=6。",
+        "把 k=6 写回 y=k/x，得到 y=6/x。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 4,
+      "hints": [],
+      "misconception": "把两个坐标相除，或算出 k 后没有写最终表达式。",
+      "template_id": "point-to-expression",
+      "parameters": {
+        "a": 2,
+        "b": 3,
+        "k": 6
+      },
+      "workspace_lines": 3,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 12,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "C2",
+      "number": "练3",
+      "role": "guided-practice",
+      "objective_id": "expression",
+      "method_id": "point-product",
+      "prompt": "反比例函数图像经过点 A(2,4)，求这个反比例函数的表达式。请先写出 k 的计算过程。",
+      "answer": "y=8/x",
+      "solution_steps": [
+        "点 (2,4) 在图像上，所以 x=2，y=4。",
+        "k=xy=2×4=8。",
+        "把 k=8 写回 y=k/x，得到 y=8/x。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 3,
+      "hints": [
+        "横坐标与纵坐标相乘得到 k。"
+      ],
+      "misconception": "把两个坐标相除，或算出 k 后没有写最终表达式。",
+      "template_id": "point-to-expression",
+      "parameters": {
+        "a": 2,
+        "b": 4,
+        "k": 8
+      },
+      "workspace_lines": 3,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 12,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "C3",
+      "number": "练7",
+      "role": "independent-practice",
+      "objective_id": "expression",
+      "method_id": "point-product",
+      "prompt": "反比例函数图像经过点 P(3,4)，求这个反比例函数的表达式。",
+      "answer": "y=12/x",
+      "solution_steps": [
+        "点 (3,4) 在图像上，所以 x=3，y=4。",
+        "k=xy=3×4=12。",
+        "把 k=12 写回 y=k/x，得到 y=12/x。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 4,
+      "hints": [],
+      "misconception": "把两个坐标相除，或算出 k 后没有写最终表达式。",
+      "template_id": "point-to-expression",
+      "parameters": {
+        "a": 3,
+        "b": 4,
+        "k": 12
+      },
+      "workspace_lines": 3,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 12,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "C4",
+      "number": "练8",
+      "role": "independent-practice",
+      "objective_id": "expression",
+      "method_id": "point-product",
+      "prompt": "反比例函数图像经过点 P(-2,3)，求这个反比例函数的表达式。",
+      "answer": "y=-6/x",
+      "solution_steps": [
+        "点 (-2,3) 在图像上，所以 x=-2，y=3。",
+        "k=xy=-2×3=-6。",
+        "把 k=-6 写回 y=k/x，得到 y=-6/x。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 4,
+      "hints": [],
+      "misconception": "把两个坐标相除，或算出 k 后没有写最终表达式。",
+      "template_id": "point-to-expression",
+      "parameters": {
+        "a": -2,
+        "b": 3,
+        "k": -6
+      },
+      "workspace_lines": 3,
+      "locked": false,
+      "stage": "class",
+      "workspace_mm": 12,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "H1",
+      "number": "课后1",
+      "role": "independent-practice",
+      "objective_id": "recognize",
+      "method_id": "recognize-standard",
+      "prompt": "指出 \\(y=\\frac{-4}{x}\\) 中的 \\(k\\)，说明 \\(x\\) 能否取0。",
+      "answer": "\\(k=-4\\)；\\(x\\) 不能取0。",
+      "solution_steps": [
+        "负号属于分子中的固定数，所以 \\(k=-4\\)。",
+        "分母不能为0，所以 \\(x\\ne0\\)。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 2,
+      "hints": [],
+      "misconception": "把 x 当成 k。",
+      "template_id": "recognize-standard",
+      "parameters": {
+        "k": -4
+      },
+      "workspace_lines": 2,
+      "locked": false,
+      "stage": "homework",
+      "workspace_mm": 3,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "H2",
+      "number": "课后2",
+      "role": "independent-practice",
+      "objective_id": "value",
+      "method_id": "substitute",
+      "prompt": "已知 \\(y=\\frac{12}{x}\\)，当 \\(x=2\\) 时求 \\(y\\)。",
+      "answer": "y=6",
+      "solution_steps": [
+        "将 \\(x=2\\) 代入分母，得到 \\(y=\\frac{12}{2}=6\\)。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 3,
+      "hints": [],
+      "misconception": "把 x 乘到 k 上，或漏掉负号。",
+      "template_id": "substitute-value",
+      "parameters": {
+        "k": 12,
+        "x": 2
+      },
+      "workspace_lines": 2,
+      "locked": false,
+      "stage": "homework",
+      "workspace_mm": 10,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "H3",
+      "number": "课后3",
+      "role": "independent-practice",
+      "objective_id": "value",
+      "method_id": "substitute",
+      "prompt": "已知 \\(y=\\frac{-8}{x}\\)，当 \\(x=4\\) 时求 \\(y\\)。",
+      "answer": "y=-2",
+      "solution_steps": [
+        "将 \\(x=4\\) 代入分母，得到 \\(y=\\frac{-8}{4}=-2\\)。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 3,
+      "hints": [],
+      "misconception": "把 x 乘到 k 上，或漏掉负号。",
+      "template_id": "substitute-value",
+      "parameters": {
+        "k": -8,
+        "x": 4
+      },
+      "workspace_lines": 2,
+      "locked": false,
+      "stage": "homework",
+      "workspace_mm": 10,
+      "figure": {},
+      "checks": []
+    },
+    {
+      "id": "H4",
+      "number": "课后4",
+      "role": "independent-practice",
+      "objective_id": "expression",
+      "method_id": "point-product",
+      "prompt": "反比例函数图像经过点 \\(A(-3,2)\\)，求其表达式。",
+      "answer": "y=-6/x",
+      "solution_steps": [
+        "由 \\(x=-3\\)、\\(y=2\\)，得到 \\(k=(-3)\\times2=-6\\)。",
+        "所以表达式为 \\(y=\\frac{-6}{x}\\)。"
+      ],
+      "difficulty": "basic",
+      "required": true,
+      "estimated_minutes": 4,
+      "hints": [],
+      "misconception": "把两个坐标相除，或算出 k 后没有写最终表达式。",
+      "template_id": "point-to-expression",
+      "parameters": {
+        "a": -3,
+        "b": 2,
+        "k": -6
+      },
+      "workspace_lines": 3,
+      "locked": false,
+      "stage": "homework",
+      "workspace_mm": 10,
+      "figure": {},
+      "checks": []
+    }
+  ],
+  "schedule": [
+    {
+      "name": "前置检查",
+      "minutes": 7
+    },
+    {
+      "name": "知识点与方法解释",
+      "minutes": 13
+    },
+    {
+      "name": "例题与紧邻模仿",
+      "minutes": 25
+    },
+    {
+      "name": "独立练习",
+      "minutes": 20
+    },
+    {
+      "name": "集中讲解错题",
+      "minutes": 15
+    },
+    {
+      "name": "总结与机动",
+      "minutes": 10
+    }
+  ],
+  "summary": [
+    "判断形式时问：能否写成 \\(y=\\frac{k}{x}\\)，且 \\(k\\ne0\\)？",
+    "求值后检查：原来的 \\(x\\) 与求出的 \\(y\\) 相乘是否等于 \\(k\\)？",
+    "由点求式时检查：坐标是否按横、纵顺序读取，算出的 \\(k\\) 是否已经代回函数表达式？"
+  ]
+}
